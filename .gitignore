@@ -69,6 +69,7 @@ venv.bak/
 *.log
 
 # Output / data
-output/
+output/*
+!output/*.csv
 *.pkl
 test_data/candidates.jsonl

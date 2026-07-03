@@ -1,0 +1,5 @@
+candidate_id,hidden_gem_score,current_title,yoe,skill_alignment,career_authenticity,views_30d,reason
+CAND_0040178,0.7265,ML Engineer,5.0,1.0000,0.6629,6,"ML Engineer at Meesho, 5.0yr XP; strong skills (1.00) & career (0.66) but only 6 views/30d"
+CAND_0035779,0.6895,ML Engineer,5.5,0.7800,0.6095,4,"ML Engineer at Swiggy, 5.5yr XP; strong skills (0.78) & career (0.61) but only 4 views/30d"
+CAND_0043904,0.6406,Data Scientist,4.6,0.8576,0.5655,8,"Data Scientist at Razorpay, 4.6yr XP; strong skills (0.86) & career (0.57) but only 8 views/30d"
+CAND_0044091,0.6129,ML Engineer,6.5,0.7643,0.6478,9,"ML Engineer at Vedantu, 6.5yr XP; strong skills (0.76) & career (0.65) but only 9 views/30d"
